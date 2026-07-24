@@ -1,0 +1,29 @@
+name: hardware_store
+description: A hardware & plumbing store inventory management app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  font_awesome_flutter: ^11.0.0
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/Icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
